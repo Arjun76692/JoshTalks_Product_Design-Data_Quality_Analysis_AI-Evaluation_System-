@@ -1,13 +1,11 @@
-# JoshTalks PM Intern — Task Solutions
+# Voice Transcription Quality overhaul
 
-**Company:** JoshTalksAI (Humanness) &nbsp;|&nbsp; **Role:** Product Management Intern &nbsp;|&nbsp; **Tasks:** 3
----
 
 ## Overview
 
 JoshTalksAI builds gold-standard datasets — speech, image, and text — to train AI models including ASR (Automatic Speech Recognition) and Vision-Language systems. This submission covers three PM intern tasks spanning platform design, data quality analysis, and AI evaluation system design.
 
-| | Task | Deliverable |
+| | Work Done | File Produced |
 |---|---|---|
 | 01 | Image Collection Platform | PRD + contributor and admin flows |
 | 02 | Identifying Low-Quality Transcribers | Python analysis + blocking recommendations |
